@@ -127,7 +127,7 @@ dependencies {
     // DataStore
     implementation("androidx.datastore:datastore-preferences:1.3.0")
     // QR codes for the WireGuard gateway's device setup
-    implementation("com.google.zxing:core:3.5.4")
+    implementation("com.google.zxing:core:3.6.0")
 
     // Test
     testImplementation("junit:junit:4.13.2")
